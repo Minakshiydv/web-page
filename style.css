@@ -1,0 +1,102 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+.main_box {
+  background-image: url("photo.jpg");
+  height: 100vh;
+  background-size: cover;
+}
+.btn_one {
+  color: wheat;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 15px;
+  line-height: 60px;
+  cursor: pointer;
+}
+.sidebar_menu {
+  position: fixed;
+  left: -300px;
+  height: 100vh;
+  width: 200px;
+  background-color: rgba(255, 255 ,255 ,0.1);
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.5);
+  transition:all  0.5s linear ;
+}
+.sidebar_menu .logo {
+  position: absolute;
+  width: 100%;
+  line-height: 60px;
+   box-shadow: 0 2px 4px rgba(255, 255, 255, 0.5);
+   height: 60px;
+
+}
+.sidebar_menu .logo a {
+  position: absolute;
+  left: 50px;
+  color: antiquewhite;
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 500;
+ 
+}
+ .sidebar_menu .btn_two 
+{
+   color: gray;
+  font-size: 15px;
+  font-weight: 700;
+  position: absolute;
+  left: 175px;
+  line-height: 60px;
+  cursor: pointer;
+}
+.sidebar_menu .menu {
+  position: absolute;
+  width: 100%;
+  top: 50px;
+}
+.sidebar_menu .menu li {
+  margin-top: 4px;
+  padding: 14px 15px;
+}
+.sidebar_menu .menu i, a {
+  color: white;
+  text-decoration: none;
+  font-size: 10px;
+}
+.sidebar_menu .menu i {
+  padding: 3px;
+}
+.sidebar_menu .social_media {
+  color: white;
+  opacity: 0.5;
+  position: absolute;
+  left: 25%;
+  bottom: 10px;
+}
+#check {
+  display: none;
+}
+.sidebar_menu .menu li:hover {
+  box-shadow: 0 0 4px rgba(255, 255, 255, 0.5);
+
+}
+.btn_one:hover i {
+  font-size: 40px;
+}
+.btn_two:hover i {
+  font-size: 25px;
+}
+.sidebar_menu .social_media i:hover {
+  color: aliceblue;
+  transform: scale(1.5);
+}
+#check:checked ~ .sidebar_menu {
+  left: 0;
+}
+#check:checked ~.btn_one i {
+  opacity: 0;
+}
